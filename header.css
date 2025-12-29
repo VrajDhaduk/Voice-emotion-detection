@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #f5f7fb;
+  }
+  
+  /* Header */
+  .header {
+    position: sticky;
+    top: 0;
+    background: linear-gradient(90deg, #1e3a8a, #4f46e5);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+  
+  /* Container */
+  .header-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Brand */
+  .brand {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  /* Navigation */
+  .nav {
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav a {
+    text-decoration: none;
+    color: #e0e7ff;
+    font-size: 14.5px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+  }
+  
+  .nav a:hover,
+  .nav a.active {
+    color: #ffffff;
+  }
+  
+  /* Underline animation */
+  .nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #ffffff;
+    transition: 0.3s;
+  }
+  
+  .nav a:hover::after,
+  .nav a.active::after {
+    width: 100%;
+  }
+  
+  /* Hamburger */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+  
+  .menu-toggle span {
+    width: 26px;
+    height: 3px;
+    background: #ffffff;
+    margin: 4px 0;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .nav {
+      position: absolute;
+      top: 65px;
+      right: 0;
+      width: 240px;
+      background: #1e3a8a;
+      flex-direction: column;
+      padding: 15px;
+      display: none;
+    }
+  
+    .nav.show {
+      display: flex;
+    }
+  
+    .nav a {
+      padding: 10px 0;
+    }
+  
+    .menu-toggle {
+      display: flex;
+    }
+  }
+  .user-profile {
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .user-profile img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid white;
+  }
+  
+  .dropdown {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    display: none;
+    min-width: 150px;
+    text-align: center;
+  }
+  
+  .dropdown p {
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  .dropdown button {
+    width: 100%;
+    background: #ef4444;
+  }
+  
+  
+  .feedback-btn {
+    margin-right: 15px;
+    padding: 8px 14px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .feedback-btn:hover {
+    background: #16a34a;
+  }
+  .contact-info {
+    display: flex;
+    gap: 15px;
+    color: #e0e7ff;
+    font-size: 13px;
+  }
+  
+  .contact-info span {
+    white-space: nowrap;
+  }
+  
+  /* Dropdown buttons */
+  .dropdown button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .dropdown button:hover {
+    background: #4338ca;
+  }
+  
+  .logout-btn {
+    background: #ef4444 !important;
+  }
+  
+  .logout-btn:hover {
+    background: #dc2626 !important;
+  }
+  
+  /* Hide contact info on mobile */
+  @media (max-width: 768px) {
+    .contact-info {
+      display: none;
+    }
+  }
+    
